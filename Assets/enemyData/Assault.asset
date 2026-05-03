@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0f2bb09e37b544cdc82fc4137a09b63b, type: 3}
+  m_Name: Assault
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyData
+  enemyName: Assault
+  modelPrefab: {fileID: 1960734358610177976, guid: c8d81892e19f64e2b91c2fa20d9c8a88, type: 3}
+  weapon: {fileID: 0}
+  gunHandBoneName: GunHand
+  xpReward: 10
+  moneyMin: 30
+  moneyMax: 70
+  health: 100
+  damage: 10
+  range: 5
+  attackChance: 0.75
+  minAttackTime: 2
+  maxAttackTime: 4
+  attackCooldown: 1
+  moveSpeed: 3.5
+  angularSpeed: 360
+  obstacleAvoidanceRadius: 0.5
+  aimSpeed: 270
+  patrolRadius: 10
+  minIdleTime: 1
+  maxIdleTime: 3
+  arrivedThreshold: 0.5
+  detectionRange: 15
+  sightBlockMask:
+    serializedVersion: 2
+    m_Bits: 0
+  lostDuration: 3

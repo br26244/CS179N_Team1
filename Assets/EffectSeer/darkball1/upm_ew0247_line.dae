@@ -1,0 +1,169 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset />
+  <library_images>
+    <image id="cpt_cmn_white0001">
+      <init_from>cpt_cmn_white0001.png</init_from>
+    </image>
+  </library_images>
+  <library_materials>
+    <material id="lambert2">
+      <instance_effect url="#Effect_lambert2" />
+    </material>
+  </library_materials>
+  <library_effects>
+    <effect id="Effect_lambert2">
+      <profile_COMMON>
+        <newparam sid="surface_lambert2-diffuse">
+          <surface type="2D">
+            <init_from>cpt_cmn_white0001</init_from>
+            <format>A8R8G8B8</format>
+          </surface>
+        </newparam>
+        <newparam sid="sampler_lambert2-diffuse">
+          <sampler2D>
+            <source>surface_lambert2-diffuse</source>
+            <wrap_s>WRAP</wrap_s>
+            <wrap_t>WRAP</wrap_t>
+          </sampler2D>
+        </newparam>
+        <technique sid="common">
+          <phong>
+            <diffuse>
+              <texture texture="sampler_lambert2-diffuse" texcoord="CHANNEL0" />
+            </diffuse>
+            <emission>
+              <color sid="emission">0 0 0 1</color>
+            </emission>
+            <specular>
+              <color sid="specular">0 0 0 1</color>
+            </specular>
+          </phong>
+        </technique>
+      </profile_COMMON>
+    </effect>
+  </library_effects>
+  <library_geometries>
+    <geometry id="upm_ew0247_line__lambert2-mesh" name="upm_ew0247_line__lambert2">
+      <mesh>
+        <source id="upm_ew0247_line__lambert2-position">
+          <float_array id="upm_ew0247_line__lambert2-position-array" count="126">-0.04549333 -0.04448979 0.005088272 0.04549333 0.04448975 0.003769946 -0.08301401 0.002279129 0.004127113 0.01446336 0.08327532 0.003226078 -0.1186629 0.0501596 0.00323226 -0.01514589 0.1231815 0.00268819 -0.1505682 0.1002632 0.002470018 -0.04191368 0.1653287 0.002162266 -0.1787317 0.1524076 0.001834591 -0.06568295 0.2093431 0.001657511 -0.2031551 0.2064106 0.001320181 -0.08629662 0.2548506 0.001183132 -0.2236184 0.2620886 0.0009100722 -0.103536 0.3015934 0.0007654796 -0.2399012 0.3192583 0.0005875488 -0.1171825 0.3493136 0.0004309067 -0.1270816 0.3978474 0.0001998966 -0.2517731 0.377545 0.000340578 -0.2590038 0.4365742 0.0001571271 -0.1330786 0.447031 9.293253E-05 -0.2616981 0.4958839 4.267942E-05 -0.1352524 0.496693 0.0001005019 -0.2599608 0.5550124 2.718107E-06 -0.1336816 0.5466622 0.0002130919 -0.2541235 0.6136536 3.681352E-05 -0.1285787 0.5967485 0.000419187 -0.244518 0.6715017 0.000144536 -0.1201562 0.6467617 0.0007072713 -0.1087106 0.6966373 0.001076766 -0.2316028 0.7283875 0.0003098807 -0.0945388 0.7463107 0.001527093 -0.2158365 0.7841416 0.0005168427 -0.07799558 0.7958101 0.002035829 -0.1977065 0.8387538 0.0007693576 -0.05943581 0.8451637 0.002580547 -0.1777 0.8922138 0.001071361 -0.03920649 0.8943787 0.003145453 -0.1561992 0.9446654 0.001422638 -0.01765459 0.9434623 0.003714755 -0.1335863 0.9962526 0.001822974 0.004557991 0.9924802 0.004286254 -0.1104179 1.047408 0.002247839</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-position-array" count="42" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="upm_ew0247_line__lambert2-normal">
+          <float_array id="upm_ew0247_line__lambert2-normal-array" count="126">-0.001956947 0.01565558 1 -0.001956947 0.01565558 1 -0.001956947 0.01565558 1 -0.001956947 0.01565558 1 -0.003913894 0.01369863 1 -0.003913894 0.01369863 1 -0.003913894 0.01174168 1 -0.003913894 0.01174168 1 -0.003913894 0.009784736 1 -0.003913894 0.009784736 1 -0.001956947 0.007827789 1 -0.001956947 0.007827789 1 -0.001956947 0.005870841 1 -0.001956947 0.005870841 1 0 0.005870841 1 0 0.005870841 1 0 0.003913894 1 0 0.003913894 1 0 0.001956947 1 0 0.001956947 1 0 0 1 0 0 1 -0.001956947 -0.001956947 1 -0.001956947 -0.001956947 1 -0.003913894 -0.001956947 1 -0.003913894 -0.001956947 1 -0.005870841 -0.003913894 1 -0.005870841 -0.003913894 1 -0.007827789 -0.003913894 1 -0.007827789 -0.003913894 1 -0.009784736 -0.003913894 1 -0.009784736 -0.003913894 1 -0.01174168 -0.003913894 1 -0.01174168 -0.003913894 1 -0.01369863 -0.003913894 1 -0.01369863 -0.003913894 1 -0.01565558 -0.001956947 1 -0.01565558 -0.001956947 1 -0.01761252 -0.001956947 1 -0.01761252 -0.001956947 1 -0.01761252 -0.001956947 1 -0.01761252 -0.001956947 1</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-normal-array" count="42" stride="3">
+              <param name="X" type="float" />
+              <param name="Y" type="float" />
+              <param name="Z" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="upm_ew0247_line__lambert2-color">
+          <float_array id="upm_ew0247_line__lambert2-color-array" count="168">1 1 1 0 1 1 1 0 1 1 1 0.5019608 1 1 1 0.5019608 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0.5019608 1 1 1 0.5019608 1 1 1 0 1 1 1 0</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-color-array" count="42" stride="4">
+              <param name="R" type="float" />
+              <param name="G" type="float" />
+              <param name="B" type="float" />
+              <param name="A" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="upm_ew0247_line__lambert2-texcoord">
+          <float_array id="upm_ew0247_line__lambert2-texcoord-array" count="84">0 0 1 0 0 0.02352941 1 0.02352941 0 0.04313725 1 0.04313725 0 0.06666666 1 0.06666666 0 0.09019607 1 0.09019607 0 0.1215686 1 0.1215686 0 0.1529412 1 0.1529412 0 0.1843137 1 0.1843137 1 0.2196078 0 0.2196078 0 0.2509804 1 0.2509804 0 0.2862745 1 0.2862745 0 0.3254902 1 0.3254902 0 0.3647059 1 0.3647059 0 0.4156862 1 0.4156862 1 0.4627451 0 0.4627451 1 0.5215687 0 0.5215687 1 0.5803921 0 0.5803921 1 0.6509804 0 0.6509804 1 0.7215686 0 0.7215686 1 0.8627451 0 0.8627451 1 1 0 1</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-texcoord-array" count="42" stride="2">
+              <param name="S" type="float" />
+              <param name="T" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <vertices id="upm_ew0247_line__lambert2-vertex">
+          <input semantic="POSITION" source="#upm_ew0247_line__lambert2-position" />
+        </vertices>
+        <triangles material="lambert2" count="40">
+          <input semantic="VERTEX" source="#upm_ew0247_line__lambert2-vertex" offset="0" />
+          <input semantic="NORMAL" source="#upm_ew0247_line__lambert2-normal" offset="1" />
+          <input semantic="COLOR" source="#upm_ew0247_line__lambert2-color" offset="2" set="0" />
+          <input semantic="TEXCOORD" source="#upm_ew0247_line__lambert2-texcoord" offset="3" set="0" />
+          <p>0 0 0 0 1 1 1 1 2 2 2 2 1 1 1 1 3 3 3 3 2 2 2 2 2 2 2 2 3 3 3 3 4 4 4 4 3 3 3 3 5 5 5 5 4 4 4 4 4 4 4 4 5 5 5 5 6 6 6 6 5 5 5 5 7 7 7 7 6 6 6 6 6 6 6 6 7 7 7 7 8 8 8 8 7 7 7 7 9 9 9 9 8 8 8 8 8 8 8 8 9 9 9 9 10 10 10 10 9 9 9 9 11 11 11 11 10 10 10 10 10 10 10 10 11 11 11 11 12 12 12 12 11 11 11 11 13 13 13 13 12 12 12 12 12 12 12 12 13 13 13 13 14 14 14 14 13 13 13 13 15 15 15 15 14 14 14 14 15 15 15 15 16 16 16 16 14 14 14 14 16 16 16 16 17 17 17 17 14 14 14 14 17 17 17 17 16 16 16 16 18 18 18 18 16 16 16 16 19 19 19 19 18 18 18 18 18 18 18 18 19 19 19 19 20 20 20 20 19 19 19 19 21 21 21 21 20 20 20 20 20 20 20 20 21 21 21 21 22 22 22 22 21 21 21 21 23 23 23 23 22 22 22 22 22 22 22 22 23 23 23 23 24 24 24 24 23 23 23 23 25 25 25 25 24 24 24 24 24 24 24 24 25 25 25 25 26 26 26 26 25 25 25 25 27 27 27 27 26 26 26 26 27 27 27 27 28 28 28 28 26 26 26 26 28 28 28 28 29 29 29 29 26 26 26 26 29 29 29 29 28 28 28 28 30 30 30 30 31 31 31 31 29 29 29 29 30 30 30 30 30 30 30 30 32 32 32 32 31 31 31 31 32 32 32 32 33 33 33 33 31 31 31 31 33 33 33 33 32 32 32 32 34 34 34 34 35 35 35 35 33 33 33 33 34 34 34 34 34 34 34 34 36 36 36 36 35 35 35 35 36 36 36 36 37 37 37 37 35 35 35 35 37 37 37 37 36 36 36 36 38 38 38 38 39 39 39 39 37 37 37 37 38 38 38 38 38 38 38 38 40 40 40 40 39 39 39 39 40 40 40 40 41 41 41 41 39 39 39 39 </p>
+        </triangles>
+      </mesh>
+    </geometry>
+  </library_geometries>
+  <library_controllers>
+    <controller id="Armature_upm_ew0247_line__lambert2-mesh">
+      <skin source="#upm_ew0247_line__lambert2-mesh">
+        <bind_shape_matrix>1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</bind_shape_matrix>
+        <source id="upm_ew0247_line__lambert2-mesh-joint">
+          <Name_array id="upm_ew0247_line__lambert2-mesh-joint-array" count="1">upm_ew0247_line</Name_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-mesh-joint-array" count="1" stride="1">
+              <param name="JOINT" type="name" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="upm_ew0247_line__lambert2-mesh-inv_bind_matrix">
+          <float_array id="upm_ew0247_line__lambert2-mesh-inv_bind_matrix-array" count="16">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-mesh-inv_bind_matrix-array" count="1" stride="16">
+              <param name="TRANSFORM" type="float4x4" />
+            </accessor>
+          </technique_common>
+        </source>
+        <source id="upm_ew0247_line__lambert2-mesh-weight">
+          <float_array id="upm_ew0247_line__lambert2-mesh-weight-array" count="1">1</float_array>
+          <technique_common>
+            <accessor source="#upm_ew0247_line__lambert2-mesh-weight-array" count="1" stride="1">
+              <param name="WEIGHT" type="float" />
+            </accessor>
+          </technique_common>
+        </source>
+        <joints>
+          <input semantic="JOINT" source="#upm_ew0247_line__lambert2-mesh-joint" />
+          <input semantic="INV_BIND_MATRIX" source="#upm_ew0247_line__lambert2-mesh-inv_bind_matrix" />
+        </joints>
+        <vertex_weights count="42">
+          <input semantic="JOINT" source="#upm_ew0247_line__lambert2-mesh-joint" offset="0" />
+          <input semantic="WEIGHT" source="#upm_ew0247_line__lambert2-mesh-weight" offset="1" />
+          <vcount>1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 </vcount>
+          <v>0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 </v>
+        </vertex_weights>
+      </skin>
+    </controller>
+  </library_controllers>
+  <library_visual_scenes>
+    <visual_scene id="Scene" name="Scene">
+      <node id="Armature" name="Armature" type="NODE">
+        <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        <node id="Armature_upm_ew0247_line" name="upm_ew0247_line" sid="upm_ew0247_line" type="JOINT">
+          <matrix sid="transform">1 0 0 0 0 1 0 0 0 0 1 0 0 0 0 1</matrix>
+        </node>
+      </node>
+      <node id="upm_ew0247_line__lambert2" name="upm_ew0247_line__lambert2" type="NODE">
+        <instance_controller url="#Armature_upm_ew0247_line__lambert2-mesh">
+          <skeleton>#Armature_upm_ew0247_line</skeleton>
+          <bind_material>
+            <technique_common>
+              <instance_material symbol="lambert2" target="#lambert2" />
+              <bind_vertex_input semantic="CHANNEL0" input_semantic="TEXCOORD" input_set="0" />
+              <bind_vertex_input semantic="CHANNEL1" input_semantic="TEXCOORD" input_set="1" />
+              <bind_vertex_input semantic="CHANNEL2" input_semantic="TEXCOORD" input_set="2" />
+            </technique_common>
+          </bind_material>
+        </instance_controller>
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>
